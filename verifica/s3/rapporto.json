@@ -1,0 +1,196 @@
+{
+  "casi64": {
+    "ok": 64,
+    "ko": []
+  },
+  "axe": {
+    "vuota": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 37
+    },
+    "A": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 38
+    },
+    "B": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 38
+    },
+    "D": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 38
+    },
+    "H": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 38
+    },
+    "K": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 38
+    },
+    "K375": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 38
+    },
+    "K768": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 38
+    }
+  },
+  "larghezze": {
+    "375SSSSSS": [],
+    "375SSSSNS": [],
+    "375NNNNNN": [],
+    "768SSSSSS": [],
+    "768SSSSNS": [],
+    "768NNNNNN": [],
+    "1024SSSSSS": [],
+    "1024SSSSNS": [],
+    "1024NNNNNN": [],
+    "1440SSSSSS": [],
+    "1440SSSSNS": [],
+    "1440NNNNNN": [],
+    "320K": []
+  },
+  "vuota": {
+    "titolo": null,
+    "semaforo": null,
+    "rimedi": [],
+    "etichetta": 0,
+    "prioTop": false,
+    "prioRim": false,
+    "invito": "",
+    "stampa": false,
+    "schedaVisibili": 1,
+    "res": "Rispondi alle sei domande: il risultato compare quando hai risposto a tutte."
+  },
+  "incompleti": {
+    "?SSSSS": {
+      "titolo": null,
+      "semaforo": null,
+      "rimedi": [],
+      "etichetta": 0,
+      "prioTop": false,
+      "prioRim": false,
+      "invito": "",
+      "stampa": false,
+      "schedaVisibili": 1,
+      "res": "Manca ancora una risposta: il risultato compare quando hai risposto a tutte e sei le domande."
+    },
+    "SSSSS?": {
+      "titolo": null,
+      "semaforo": null,
+      "rimedi": [],
+      "etichetta": 0,
+      "prioTop": false,
+      "prioRim": false,
+      "invito": "",
+      "stampa": false,
+      "schedaVisibili": 1,
+      "res": "Manca ancora una risposta: il risultato compare quando hai risposto a tutte e sei le domande."
+    },
+    "NNN???": {
+      "titolo": null,
+      "semaforo": null,
+      "rimedi": [],
+      "etichetta": 0,
+      "prioTop": false,
+      "prioRim": false,
+      "invito": "",
+      "stampa": false,
+      "schedaVisibili": 1,
+      "res": "Mancano ancora 3 risposte: il risultato compare quando hai risposto a tutte e sei le domande."
+    },
+    "??????": {
+      "titolo": null,
+      "semaforo": null,
+      "rimedi": [],
+      "etichetta": 0,
+      "prioTop": false,
+      "prioRim": false,
+      "invito": "",
+      "stampa": false,
+      "schedaVisibili": 1,
+      "res": "Rispondi alle sei domande: il risultato compare quando hai risposto a tutte."
+    }
+  },
+  "invitoA": "Il passo successivo è la valutazione riservata: porta con te i documenti.",
+  "invitoB": "Parti dal controllo in Comune, prima degli altri punti, e porta i documenti alla valutazione riservata.",
+  "invitoD": "Il passo successivo è la valutazione riservata: porta con te i documenti, anche quelli dei punti ancora aperti.",
+  "invitoH": "Parti dal primo punto dell'elenco e porta i documenti alla valutazione riservata.",
+  "invitoK": "Parti dal primo punto dell'elenco e porta i documenti alla valutazione riservata.",
+  "cambio": {
+    "prima": "Pronto",
+    "dopo": "Quasi pronto [3]",
+    "ritorno": "Pronto",
+    "stessoDocumento": 1
+  },
+  "tab": [
+    "q1-si",
+    "q2-si",
+    "q3-si",
+    "q4-si",
+    "q5-si",
+    "q6-si",
+    "Scheda breve sugli impianti",
+    "btn-contatto"
+  ],
+  "tastiera": {
+    "titolo": "Quasi pronto, ma c'è un punto da chiudere prima di tutto",
+    "semaforo": "Semaforo: Giallo",
+    "rimedi": [
+      5
+    ],
+    "etichetta": 1,
+    "prioTop": true,
+    "prioRim": false,
+    "invito": "Parti dal controllo in Comune, prima degli altri punti, e porta i documenti alla valutazione riservata.",
+    "stampa": true,
+    "schedaVisibili": 1,
+    "res": "Riepilogo del 28 dicembre 2026. Le tue risposte: 1. Atto di provenienza: Sì · 2. Planimetria catastale: Sì · 3. APE: Sì "
+  },
+  "annuncio": "Semaforo Giallo: Quasi pronto, ma c'è un punto da chiudere prima di tutto. Punti da sistemare: 1.",
+  "etichette": [],
+  "movimentoRidotto": [
+    "reveal-fade",
+    "0s"
+  ],
+  "senzaPointer": [],
+  "rete": [
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+  ],
+  "memoria": [
+    "",
+    0
+  ],
+  "iframe": {
+    "apertura": [
+      2143,
+      2167,
+      2143
+    ],
+    "dopo": {
+      "ultimo": 3674,
+      "altezza": "3674px",
+      "classe": "embedded",
+      "h1": "none",
+      "brand": "none",
+      "corpo": 3674,
+      "scorre": false,
+      "target": "_top"
+    }
+  },
+  "pagineStampa": {
+    "A": 1,
+    "K": 2
+  }
+}
