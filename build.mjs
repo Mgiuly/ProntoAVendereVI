@@ -8,7 +8,7 @@ const html = leggi('src/pagina.html')
   .replace('/*LOGICA*/', () => js('src/logica.js'))
   .replace('/*TESTI*/', () => js('src/testi.js'))
   .replace('/*UI*/', () => leggi('src/ui.js'));
-const AMMESSI = ['https://fonts.googleapis.com', 'https://fonts.gstatic.com', 'https://giuliatobattistin.it/it/contatti'];
+const AMMESSI = ['https://fonts.googleapis.com', 'https://fonts.gstatic.com', 'https://cal.com/marco-giuliato-rhqsn0/valutazione-riservata'];
 const ext = [...html.matchAll(/(?:src|href)=["'](https?:[^"']+)/g)].map((m) => m[1]).filter((u) => !AMMESSI.some((a) => u.startsWith(a)));
 if (ext.length) { console.error('Riferimento esterno non ammesso', ext); process.exit(1); }
 for (const v of [/gratuit/i, /via libera/i, /fetch\(|XMLHttpRequest|localStorage|sessionStorage|document\.cookie/]) if (v.test(html)) { console.error('Vietato:', v); process.exit(1); }

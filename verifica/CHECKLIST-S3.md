@@ -26,5 +26,5 @@ File: `src/pagina.html`, `src/ui.js`, `src/stile.css`, `src/testi.js`, `src/stil
 - [x] Nessun cookie, nessuna memoria locale, nessun invio.
 
 ## Iframe e stampa
-- [x] In iframe: classe `embedded`, eyebrow e H1 nascosti, messaggi `{source:'gb-calcolatore', type:'height', height}` a ogni variazione (2143 → 3734 px dopo il caso K), nessuno scorrimento interno; il contatto apre con `target="_top"`.
+- [x] In iframe: classe `embedded`, eyebrow e H1 nascosti, messaggi `{source:'gb-calcolatore', type:'height', height}` a ogni variazione (2143 → 3734 px dopo il caso K), nessuno scorrimento interno; il bottone «Chiedi una valutazione riservata» porta a https://cal.com/marco-giuliato-rhqsn0/valutazione-riservata (pagina di prenotazione Cal.com verificata il 28/12/2026) e apre con `target="_top"`.
 - [x] Stampa A4: caso A 1 pagina, caso K 2 pagine; data, sei risposte, esito, rimedi nell'ordine mostrato, scheda impianti per intero, limiti per intero, fonti, invito e contatti dell'agenzia.
