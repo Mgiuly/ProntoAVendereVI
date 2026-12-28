@@ -84,3 +84,4 @@ legend .n{flex:none;display:inline-flex;align-items:center;justify-content:cente
   .fonte{font-size:8.5pt}.invito-contatto{margin:8px 0 0;text-align:left;font-size:9.5pt;max-width:none}
   .contatti{display:block;margin-top:6px;font-size:9pt}
 }
+a.btn{text-decoration:none}

@@ -47,5 +47,6 @@ export const SERVIZIO = {
     rosso: "Parti dal primo punto dell'elenco e porta i documenti alla valutazione riservata.",
   },
   bottone: 'Chiedi una valutazione riservata',
+  whatsapp: 'Scrivici su WhatsApp',
   stampa: 'Stampa o salva il riepilogo',
 };

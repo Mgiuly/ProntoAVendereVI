@@ -66,7 +66,7 @@ R.rete = await ev(`[...new Set(performance.getEntriesByType('resource').map(e=>n
 // iframe
 await vp(768); await vai(OSPITE); await attesa(800); R.iframe = { apertura: await ev('msgs.slice()') };
 await ev(`document.getElementById('i').contentWindow.eval(${JSON.stringify(compila('NNNNNN'))})`); await attesa(900);
-R.iframe.dopo = await ev(`(()=>{const f=document.getElementById('i'),d=f.contentDocument;return {ultimo:msgs.slice(-1)[0],altezza:f.style.height,classe:d.documentElement.className,h1:getComputedStyle(d.querySelector('h1')).display,brand:getComputedStyle(d.querySelector('.brand')).display,corpo:Math.ceil(d.body.getBoundingClientRect().height),scorre:d.documentElement.scrollHeight>f.clientHeight+1,target:d.querySelector('.btn-link').target,href:d.querySelector('.btn-link').href}})()`);
+R.iframe.dopo = await ev(`(()=>{const f=document.getElementById('i'),d=f.contentDocument;return {ultimo:msgs.slice(-1)[0],altezza:f.style.height,classe:d.documentElement.className,h1:getComputedStyle(d.querySelector('h1')).display,brand:getComputedStyle(d.querySelector('.brand')).display,corpo:Math.ceil(d.body.getBoundingClientRect().height),scorre:d.documentElement.scrollHeight>f.clientHeight+1,target:d.querySelector('.btn-link').target,href:d.querySelector('.btn-link').href,wa:d.getElementById('btn-whatsapp').href,waTarget:d.getElementById('btn-whatsapp').target,waTesto:d.getElementById('btn-whatsapp').textContent,iframeEsterni:d.querySelectorAll('iframe,embed,object').length}})()`);
 await scatta('iframe-768', 768);
 // stampa
 await vp(1024); await vai(PAGINA); R.pagineStampa = {};

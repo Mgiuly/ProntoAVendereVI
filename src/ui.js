@@ -19,6 +19,7 @@
   document.querySelector('#scheda-limiti .scheda-testo').textContent = T.schedaImpianti;
   $('btn-print').textContent = S.stampa;
   $('btn-contatto').textContent = S.bottone;
+  $('btn-whatsapp').textContent = S.whatsapp;
 
   $('domande').innerHTML = T.domande.map(function (d) {
     var id = 'q' + d.n;
